@@ -97,6 +97,6 @@ describe("conteúdo", () => {
 	it("mantém os fatos que não podem divergir", () => {
 		const text = all.join(" ");
 		expect(text).toContain("19/09/2026");
-		expect(text).toMatch(/R\$\s?15 mil/);
+		expect(text).toMatch(/R\$\s?23 mil/);
 	});
 });

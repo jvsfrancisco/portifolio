@@ -52,7 +52,7 @@ export const projects: Project[] = [
 			},
 		],
 		metrics: [
-			{ value: "+R$ 15 mil", label: "em vendas registradas desde 19/09/2026" },
+			{ value: "+R$ 23 mil", label: "em vendas registradas desde 19/09/2026" },
 			{
 				value: "571 commits",
 				label: "e 69 pull requests de junho a outubro de 2026",

@@ -18,7 +18,7 @@ export const timeline: TimelineEvent[] = [
 		kind: "work",
 		place: "Azzas 2154",
 		role: "estágio de dev web",
-		body: "E-commerce das marcas do grupo (Animale, BYNV, Off Premium, Cris Barros, FARM, Fábula, Maria Filó, Foxton e outras), e-mails transacionais e correções pontuais.",
+		body: "E-commerce das marcas do grupo (Animale, NV, Off Premium, Cris Barros, FARM, Fábula, Maria Filó, Foxton e outras), e-mails transacionais e correções pontuais.",
 		period: "jan/2025 até hoje",
 		details: {
 			summary: "Tudo o que fiz na Azzas, em detalhe",
@@ -26,23 +26,23 @@ export const timeline: TimelineEvent[] = [
 				{
 					heading: "No e-commerce, em todas as marcas",
 					points: [
-						"Desenvolvo e mantenho o e-commerce VTEX de Animale, BYNV, Off Premium, Cris Barros, FARM, FARM Etc, Fábula, Carol Bassi, Maria Filó e Foxton.",
+						"Desenvolvo e mantenho o e-commerce VTEX de Animale, NV, Off Premium, Cris Barros, FARM, FARM Etc, Fábula, Carol Bassi, Maria Filó e Foxton.",
 						"Mudanças que se repetem entre as marcas: Pix parcelado do Pagaleve, banners do Pagaleve, texto de opt-in da newsletter e o botão de revisão do pagamento.",
 						"Animale e FARM: correção de bugs e de layout shift no checkout.",
 						"Animale: cupom e código de vendedor que voltavam depois de removidos, e um pipeline de release do checkout.",
 						"Estudo para esconder a promissória (forma de pagamento das trocas) do checkout, com a solução definida junto da VTEX: isolá-la em outra política comercial.",
 						"Integrei o checkout às APIs REST da VTEX e ao Master Data.",
-						"Auditei o repositório da BYNV e transformei o resultado num backlog de 22 issues.",
+						"Auditei o repositório de NV e transformei o resultado num backlog de 22 issues.",
 					],
 				},
 				{
 					heading: "E-mails transacionais",
 					points: [
-						"Templates de e-mail para Cris Barros, BYNV, FARM, Off Premium e outras marcas do grupo: confirmação, pagamento aprovado, enviado, entregue, cancelado e troca.",
+						"Templates de e-mail para Cris Barros, NV, FARM, Off Premium e outras marcas do grupo: confirmação, pagamento aprovado, enviado, entregue, cancelado e troca.",
 					],
 				},
 				{
-					heading: "Na BYNV",
+					heading: "Em NV",
 					points: [
 						"Stories de produto: o visualizador, a capa de cada página e até 6 produtos por story, com o minicart embutido para comprar sem sair.",
 						"Pós-compra: botão de pedido personalizado e aviso antifraude na página de pedido concluído.",

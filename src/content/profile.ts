@@ -56,7 +56,7 @@ export const about = {
 	lead: "Sou estagiário de dev web na Azzas 2154, um dos maiores grupos de moda da América Latina.",
 	paragraphs: [
 		"Lá eu trabalho no e-commerce das marcas do grupo: checkout, e-mails transacionais, correções gerais e criação de novas features.",
-		"Tenho a Quazz, consultoria de sites e sistemas para pequenos negócios, que toco em parceria. O primeiro sistema, o caixa e financeiro de uma loja de biquínis, está no ar desde 19/09/2026, com mais de R$ 15 mil em vendas.",
+		"Tenho a Quazz, consultoria de sites e sistemas para pequenos negócios, que toco em parceria. O primeiro sistema, o caixa e financeiro de uma loja de biquínis, está no ar desde 19/09/2026, com mais de R$ 23 mil em vendas.",
 		"Curso Ciência da Computação na PUC-Rio, com formatura prevista para dez/2027.",
 	],
 };
@@ -81,8 +81,8 @@ export const azzasShots: Array<ProjectImage & { label: string }> = [
 		src: "/img/bynv-home.jpg",
 		width: 900,
 		height: 425,
-		alt: "Home pública da BYNV. Não fiz esta página, trabalho na loja",
-		label: "BYNV",
+		alt: "Home pública de NV. Não fiz esta página, trabalho na loja",
+		label: "NV",
 	},
 	{
 		src: "/img/farm-etc-home.jpg",
